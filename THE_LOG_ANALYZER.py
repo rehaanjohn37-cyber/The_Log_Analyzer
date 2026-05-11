@@ -62,4 +62,4 @@ def log_analyzer(log_file):
 
     return failed_login_attempts # The following data can be used for the remaining steps of Incident reponse.
 
-log_analyzer("D:\\PYTHON\\log.txt")
+log_analyzer("log.txt") # Log files are ingested here.
